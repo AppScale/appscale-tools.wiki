@@ -5,7 +5,7 @@ Welcome to the AppScale wiki! We're in a bit of a transition period from our old
 [[Extending the AppScale Tools to install on other distros|Extending-the-AppScale-Tools-to-install-on-other-distros]]
 
 Issues Slated for Fixing in AppScale 1.6.4 (due 11/21/12):
-* [[Tools erroneously allow Java apps without 'threadsafe' tag|https://github.com/AppScale/appscale-tools/issues/18]] (merged into appscale/testing)
+* [[Tools erroneously allow Java apps without 'threadsafe' tag|https://github.com/AppScale/appscale-tools/issues/18]] (merged into appscale-tools/testing)
 
 Release Status:
 * Currently in development mode - to conclude on 11/14/12
