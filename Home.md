@@ -6,6 +6,7 @@ Welcome to the AppScale wiki! We're in a bit of a transition period from our old
 
 Issues Slated for Fixing in AppScale 1.6.4 (due 11/21/12):
 * [[Tools erroneously allow Java apps without 'threadsafe' tag|https://github.com/AppScale/appscale-tools/issues/18]] (merged into appscale-tools/testing)
+* [[Tools do not copy over JSON metadata file|https://github.com/AppScale/appscale-tools/issues/20]]
 
 Release Status:
 * Currently in development mode - to conclude on 11/14/12
