@@ -4,7 +4,11 @@ Welcome to the AppScale wiki! We're in a bit of a transition period from our old
 
 [[Extending the AppScale Tools to install on other distros|Extending-the-AppScale-Tools-to-install-on-other-distros]]
 
-Issues Slated for Fixing in AppScale 1.6.4 (due 11/21/12):
+Issues Slated for Fixing in AppScale 1.6.5 (due ??):
+
+* [[Tools do not validate ami/emi in cloud deployments|https://github.com/AppScale/appscale-tools/issues/33]] [[(pull request open)|https://github.com/AppScale/appscale-tools/pull/34]]
+
+Issues Fixed in AppScale 1.6.4 (due 11/21/12):
 * [[Tools erroneously allow Java apps without 'threadsafe' tag|https://github.com/AppScale/appscale-tools/issues/18]] (merged into appscale-tools/testing)
 * [[Tools do not copy over JSON metadata file|https://github.com/AppScale/appscale-tools/issues/20]] (merged into appscale-tools/testing)
 * [[Disable use of --iaas flag in run-instances|https://github.com/AppScale/appscale-tools/issues/25]] ([[pull request sent|https://github.com/AppScale/appscale-tools/pull/26]])
