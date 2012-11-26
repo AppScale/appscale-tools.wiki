@@ -4,7 +4,7 @@ Welcome to the AppScale wiki! We're in a bit of a transition period from our old
 
 [[Extending the AppScale Tools to install on other distros|Extending-the-AppScale-Tools-to-install-on-other-distros]]
 
-Issues Slated for Fixing in AppScale 1.6.5 (due ??):
+Issues Slated for Fixing in AppScale 1.6.5 (due 12/18/12):
 
 * [[Tools do not validate ami/emi in cloud deployments|https://github.com/AppScale/appscale-tools/issues/33]] [[(pull request open)|https://github.com/AppScale/appscale-tools/pull/34]]
 
