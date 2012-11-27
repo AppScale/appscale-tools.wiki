@@ -12,6 +12,7 @@ Issues Slated for Fixing in AppScale 1.6.5 (due 12/18/12):
 
 * [[Tools do not validate ami/emi in cloud deployments|https://github.com/AppScale/appscale-tools/issues/33]] [[(pull request open)|https://github.com/AppScale/appscale-tools/pull/34]]
 * [[Tools should warn users on unsupported deployments|https://github.com/AppScale/appscale-tools/issues/35]]
+* [[Updating locations metadata file after arg validation (pull request open)|https://github.com/AppScale/appscale-tools/pull/38]]
 
 Release Status:
 * Currently in development mode, switching to QA on 12/10/12
