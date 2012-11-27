@@ -1,4 +1,4 @@
-Contributions are gladly considered for the AppScale tools. Here's the process to follow when making contributions:
+Contributions are gladly welcomed for the AppScale Tools. Here's the process to follow when making contributions:
 
 1. Clone down your fork
 2. Create a thoughtfully named topic branch to contain your change
