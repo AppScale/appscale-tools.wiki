@@ -7,6 +7,7 @@ Welcome to the AppScale wiki! We're in a bit of a transition period from our old
 Issues Slated for Fixing in AppScale 1.6.5 (due 12/18/12):
 
 * [[Tools do not validate ami/emi in cloud deployments|https://github.com/AppScale/appscale-tools/issues/33]] [[(pull request open)|https://github.com/AppScale/appscale-tools/pull/34]]
+* [[Tools should warn users on unsupported deployments|https://github.com/AppScale/appscale-tools/issues/35]]
 
 Issues Fixed in AppScale 1.6.4 (due 11/21/12):
 * [[Tools erroneously allow Java apps without 'threadsafe' tag|https://github.com/AppScale/appscale-tools/issues/18]] (merged into appscale-tools/testing)
