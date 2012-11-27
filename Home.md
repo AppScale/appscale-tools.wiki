@@ -11,9 +11,9 @@ Welcome to the AppScale wiki! We're in a bit of a transition period from our old
 Issues Slated for Fixing in AppScale 1.6.5 (due 12/18/12):
 
 * [[Tools do not validate ami/emi in cloud deployments|https://github.com/AppScale/appscale-tools/issues/33]] (merged into appscale-tools/testing)
-* [[Tools should warn users on unsupported deployments|https://github.com/AppScale/appscale-tools/issues/35]] [[(pull request open)|https://github.com/AppScale/appscale-tools/pull/37]]
-* [[Updating locations metadata file after arg validation (pull request open)|https://github.com/AppScale/appscale-tools/pull/38]]
-* [[Enable use of m1.medium instance type on EC2 (pull request open)|https://github.com/AppScale/appscale-tools/pull/39]]
+* [[Tools should warn users on unsupported deployments|https://github.com/AppScale/appscale-tools/issues/35]] (merged into appscale-tools/testing)
+* [[Updating locations metadata file after arg validation|https://github.com/AppScale/appscale-tools/pull/38]] (merged into appscale-tools/testing)
+* [[Enable use of m1.medium instance type on EC2|https://github.com/AppScale/appscale-tools/pull/39]] (merged into appscale-tools/testing)
 
 Release Status:
 * Currently in development mode, switching to QA on 12/10/12
