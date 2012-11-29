@@ -14,7 +14,7 @@ Issues Slated for Fixing in AppScale 1.6.5 (due 12/18/12):
 * [[Tools should warn users on unsupported deployments|https://github.com/AppScale/appscale-tools/issues/35]] (merged into appscale-tools/testing)
 * [[Updating locations metadata file after arg validation|https://github.com/AppScale/appscale-tools/pull/38]] (merged into appscale-tools/testing)
 * [[Enable use of m1.medium instance type on EC2|https://github.com/AppScale/appscale-tools/pull/39]] (merged into appscale-tools/testing)
-* [[Tools should validate AppScale version|https://github.com/AppScale/appscale-tools/issues/40]] [[(pull request open)|https://github.com/AppScale/appscale-tools/pull/41]]
+* [[Tools should validate AppScale version|https://github.com/AppScale/appscale-tools/issues/40]] (merged into appscale-tools/testing)
 * [[Tools report EC2_ACCESS_KEY and EC2_SECRET_KEY to standard out|https://github.com/AppScale/appscale-tools/issues/42]] (merged into appscale-tools/testing)
 * [[Tools can fail to start AppController|https://github.com/AppScale/appscale-tools/issues/45]]
 
