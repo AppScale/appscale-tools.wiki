@@ -17,6 +17,7 @@ Issues Slated for Fixing in AppScale 1.6.5 (due 12/18/12):
 * [[Tools should validate AppScale version|https://github.com/AppScale/appscale-tools/issues/40]] (merged into appscale-tools/testing)
 * [[Tools report EC2_ACCESS_KEY and EC2_SECRET_KEY to standard out|https://github.com/AppScale/appscale-tools/issues/42]] (merged into appscale-tools/testing)
 * [[Tools can fail to start AppController|https://github.com/AppScale/appscale-tools/issues/45]]
+* [[Tools do not fail if no network tags are free|https://github.com/AppScale/appscale-tools/issues/46]] [[(pull request open)|https://github.com/AppScale/appscale-tools/pull/47]]
 
 Release Status:
 * Currently in development mode, switching to QA on 12/10/12
