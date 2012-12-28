@@ -8,11 +8,11 @@ Welcome to the AppScale wiki! We're in a bit of a transition period from our old
 
 # For the Upcoming Release:
 
-Issues Slated for Fixing in AppScale 1.6.6 (due 12/18/12):
-* in progress
+Issues Slated for Fixing in AppScale 1.6.6 (due 01/21/12):
+* Easier deployments via AppScalefile
 
 Release Status:
-* determining product backlog
+* In development
 
 ***
 
