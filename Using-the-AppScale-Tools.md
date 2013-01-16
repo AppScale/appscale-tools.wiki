@@ -24,7 +24,11 @@ The first command, `appscale init cloud`, writes an AppScalefile in the current 
 
 Once AppScale is started via `appscale up`, a number of commands are available to interact with the running AppScale deployment. They include:
 
+
 `appscale deploy app`: Deploys the Google App Engine application found at `app` (replacing `appscale-upload-app`).
+
 `appscale status`: Prints the status of the virtual machines in your AppScale cloud (replacing `appscale-describe-instances`).
+
 `appscale ssh`: Logs into the first node in your AppScale deployment. To log into other nodes, indicate which node you wish to log into (e.g., `appscale ssh 1` to log into the second node).
+
 `appscale tail <id> <regex>`:
