@@ -31,4 +31,14 @@ Once AppScale is started via `appscale up`, a number of commands are available t
 
 `appscale ssh`: Logs into the first node in your AppScale deployment. To log into other nodes, indicate which node you wish to log into (e.g., `appscale ssh 1` to log into the second node).
 
-`appscale tail <id> <regex>`:
+`appscale tail <id> <regex>`: Follows the logs on the node with identifier `id`, where the logs to follow match `<regex>`. If no `id` or `regex` are given, this command defaults to tailing the AppController logs on the first node in your deployment.
+
+## Step 3: Power Down AppScale
+
+Finally, to tear down your AppScale deployment:
+
+```
+appscale down
+```
+
+For virtualized cluster deployments, this stops all AppScale services on your cluster, and for cloud deployments, this also terminates the virtual machines in your AppScale cloud.
