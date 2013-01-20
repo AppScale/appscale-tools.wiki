@@ -14,7 +14,7 @@ apt-get install git-core
 git clone git://github.com/AppScale/appscale-tools.git
 ```
 
-## Step 3: Run the Tools Builds Script
+## Step 3: Run the Tools Build Script
 
 ```
 sudo su
