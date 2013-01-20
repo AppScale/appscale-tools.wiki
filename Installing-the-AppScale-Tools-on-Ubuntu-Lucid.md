@@ -21,3 +21,6 @@ sudo su
 cd appscale-tools/debian
 bash appscale_build.sh
 ```
+
+## Getting Help
+If you run into any problems, please send an email to us via the [[AppScale Community|https://groups.google.com/forum/?fromgroups#!forum/appscale_community]] group or join us on #appscale on freenode.
