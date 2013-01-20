@@ -1,0 +1,29 @@
+***
+
+# For the Upcoming Release:
+
+Issues Slated for Fixing in AppScale 1.6.6 (due 01/21/12):
+* Easier deployments via AppScalefile
+
+Release Status:
+* In QA
+
+***
+
+## For Old Releases:
+
+Issues Fixed in AppScale 1.6.5 (due 12/18/12):
+
+* [[Tools do not validate ami/emi in cloud deployments|https://github.com/AppScale/appscale-tools/issues/33]] (merged into appscale-tools/testing)
+* [[Tools should warn users on unsupported deployments|https://github.com/AppScale/appscale-tools/issues/35]] (merged into appscale-tools/testing)
+* [[Updating locations metadata file after arg validation|https://github.com/AppScale/appscale-tools/pull/38]] (merged into appscale-tools/testing)
+* [[Enable use of m1.medium instance type on EC2|https://github.com/AppScale/appscale-tools/pull/39]] (merged into appscale-tools/testing)
+* [[Tools should validate AppScale version|https://github.com/AppScale/appscale-tools/issues/40]] (merged into appscale-tools/testing)
+* [[Tools report EC2_ACCESS_KEY and EC2_SECRET_KEY to standard out|https://github.com/AppScale/appscale-tools/issues/42]] (merged into appscale-tools/testing)
+* [[Tools can fail to start AppController|https://github.com/AppScale/appscale-tools/issues/45]] (merged into appscale-tools/testing)
+* [[Tools do not fail if no network tags are free|https://github.com/AppScale/appscale-tools/issues/46]] (merged into appscale-tools/testing)
+
+Issues Fixed in AppScale 1.6.4 (due 11/21/12):
+* [[Tools erroneously allow Java apps without 'threadsafe' tag|https://github.com/AppScale/appscale-tools/issues/18]] (merged into appscale-tools/testing)
+* [[Tools do not copy over JSON metadata file|https://github.com/AppScale/appscale-tools/issues/20]] (merged into appscale-tools/testing)
+* [[Disable use of --iaas flag in run-instances|https://github.com/AppScale/appscale-tools/issues/25]] (merged into appscale-tools/testing)
