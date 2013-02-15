@@ -1,6 +1,6 @@
 ## Introduction
 
-This document details how to build the AppScale Tools on Mac OSX 10.8 (Mountain Lion). If you run into any problems, you can possibly get help via the [[AppScale Community|https://groups.google.com/forum/?fromgroups#!forum/appscale_community]] group or join #appscale on freenode.
+This document details how to build the AppScale Tools on Mac OSX 10.8 (Mountain Lion). If you run into any problems, you can get help via the [[AppScale Community|https://groups.google.com/forum/?fromgroups#!forum/appscale_community]] group or join #appscale on freenode.
 
 ## Step 1: Install homebrew
 
