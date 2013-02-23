@@ -1,9 +1,7 @@
 The AppScale tools provide users with the ability to start, stop, and interact with their AppScale deployments from a command-line interface. To install the AppScale tools, users can download them (or fetch them via `git`), and then run `bash appscale-tools/debian/appscale_install.sh`. Currently, the AppScale tools are supported on the following distributions:
 
-* Ubuntu Jaunty
-* Ubuntu Karmic
 * Ubuntu Lucid
-* Ubuntu Natty (experimental)
+* Mac OS X 10.8 (Mountain Lion)
 
 The list of supported distributions can be found by running `ls appscale-tools/debian/appscale_install_*`. Users looking to add support for the AppScale tools on a new distribution should follow this process:
 
