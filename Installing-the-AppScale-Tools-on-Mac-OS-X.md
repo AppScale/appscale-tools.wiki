@@ -30,6 +30,6 @@ Read in the exported path variable
 . ~/.profile
 ```
 
-Test your setup by running `euca-version`. It should print `euca2ools 2.1.0 (Stencil)`
+Test your setup by running `euca-version`. It should print `euca2ools 2.1.1 (Stencil)`
 
 And you're good to go!
