@@ -10,14 +10,14 @@ Make sure that homebrew is installed properly with `brew doctor`. Fix all issues
 
 ## Step 2: Get appscale-tools
 
-Get latest appscale tools (1.6.7 at time of writing). If a newer version is available at the [appscale download page](http://download.appscale.com), please update this page accordingly.
+Get latest appscale tools. If a newer version is available at the [appscale download page](http://download.appscale.com), please update this page accordingly.
 
 ```
 brew install wget
-wget https://github.com/AppScale/appscale-tools/archive/1.6.7.tar.gz -O appscale-tools-1.6.7.tar.gz
-tar xvf appscale-tools-1.6.7.tar.gz
+wget https://github.com/AppScale/appscale-tools/archive/1.6.8.tar.gz -O appscale-tools-1.6.8.tar.gz
+tar xvf appscale-tools-1.6.8.tar.gz
 
-./appscale-tools-1.6.7/osx/appscale_install.sh
+./appscale-tools-1.6.8/osx/appscale_install.sh
 ```
 
 Create/edit your `~/.profile` file and add
