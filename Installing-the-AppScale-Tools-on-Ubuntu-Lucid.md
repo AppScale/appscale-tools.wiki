@@ -10,9 +10,8 @@ Begin by becoming the root user and installing the AppScale Tools:
 
 ```
 sudo su
-apt-get install -y python-m2crypto
-tar zxvf appscale-tools-1.6.8.tar.gz
-cd appscale-tools-1.6.8/debian
+tar zxvf appscale-tools-1.7.0.tar.gz
+cd appscale-tools-1.7.0/debian
 bash appscale_build.sh
 ```
 
