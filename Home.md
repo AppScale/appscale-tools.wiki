@@ -1,4 +1,4 @@
-Welcome to the AppScale wiki! Check out [[info on upcoming and past releases|Changelog]] or other info here!
+Welcome to the AppScale wiki! Check out [[info on upcoming and past releases|https://trello.com/appscalesystems]] or other info here!
 
 [[Installing the AppScale Tools]]
 
