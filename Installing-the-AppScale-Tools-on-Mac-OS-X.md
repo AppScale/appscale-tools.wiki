@@ -14,10 +14,10 @@ Get latest appscale tools. If a newer version is available at the [appscale down
 
 ```
 brew install wget
-wget https://github.com/AppScale/appscale-tools/archive/1.6.8.tar.gz -O appscale-tools-1.6.8.tar.gz
-tar xvf appscale-tools-1.6.8.tar.gz
+wget https://github.com/AppScale/appscale-tools/archive/1.7.0.tar.gz -O appscale-tools-1.7.0.tar.gz
+tar xvf appscale-tools-1.7.0.tar.gz
 
-./appscale-tools-1.6.8/osx/appscale_install.sh
+./appscale-tools-1.7.0/osx/appscale_install.sh
 ```
 
 Create/edit your `~/.profile` file and add
