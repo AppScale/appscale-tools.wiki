@@ -10,8 +10,8 @@ Begin by becoming the root user and installing the AppScale Tools:
 
 ```
 sudo su
-tar zxvf appscale-tools-1.7.0.tar.gz
-cd appscale-tools-1.7.0/debian
+tar zxvf appscale-tools-1.9.0.tar.gz
+cd appscale-tools-1.9.0/debian
 bash appscale_build.sh
 ```
 
