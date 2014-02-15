@@ -1,6 +1,6 @@
 ## Introduction
 
-This document details how to build the AppScale Tools on an Ubuntu Lucid 64-bit image. If you run into any problems, please send an email to us via the [[AppScale Community|https://groups.google.com/forum/?fromgroups#!forum/appscale_community]] group or join us on #appscale on freenode.
+This document details how to build the AppScale Tools on an Ubuntu Precise 64-bit image. If you run into any problems, please send an email to us via the [[AppScale Community|https://groups.google.com/forum/?fromgroups#!forum/appscale_community]] group or join us on #appscale on freenode.
 
 ## Step 1: [[Download the AppScale Tools|http://download.appscale.com]]
 
@@ -10,8 +10,8 @@ Begin by becoming the root user and installing the AppScale Tools:
 
 ```
 sudo su
-tar zxvf appscale-tools-1.9.0.tar.gz
-cd appscale-tools-1.9.0/debian
+tar zxvf appscale-tools.tar.gz
+cd appscale-tools/debian
 bash appscale_build.sh
 ```
 
