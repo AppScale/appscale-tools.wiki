@@ -2,7 +2,7 @@
 
 This document details how to build the AppScale Tools on an Ubuntu Precise 64-bit image. If you run into any problems, please send an email to us via the [[AppScale Community|https://groups.google.com/forum/?fromgroups#!forum/appscale_community]] group or join us on #appscale on freenode.
 
-## Step 1: [[Download the AppScale Tools|http://download.appscale.com]]
+## Step 1: [[Download the AppScale Tools|http://www.appscale.com/community/downloads/]]
 
 ## Step 2: Run the Tools Build Script
 
